@@ -1,6 +1,6 @@
 # GNU/Linux and MIDI
 
-So far, the best how-to/tutorial I've found is the one written by [Ted Felix](http://tedfelix.com/), called [Ted's Linux MIDI Guide](linux/linux-midi.html). He pretty much covers everything one needs to know in order to get `jackd` + `fluidsynth` up and running.  
+So far, the best how-to/tutorial I've found is the one written by [Ted Felix](http://tedfelix.com/), called [Ted's Linux MIDI Guide]((http://tedfelix.com/linux/linux-midi.html). He pretty much covers everything one needs to know in order to get `jackd` + `fluidsynth` up and running.  
 But if you want the *TL;DR* version:  
 
 ### Packages to install
