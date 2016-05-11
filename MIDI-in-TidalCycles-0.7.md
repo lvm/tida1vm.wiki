@@ -1,7 +1,7 @@
 The first thing to do is to upgrade `ghc` to 7.10. It's really important since with older versions this won't work.
 The same steps apply for both [tidal-midi-fluidsynth](https://github.com/lvm/tidal-midi-fluidsynth) and [tidal-midi-volca](https://github.com/tidalcycles/tidal-midi-volca)
 
-Let's say you cloned and ran `cabal {configure,build,install}` for any of them, the next steps are:
+Let's say you cloned and ran `cabal {configure,build,install}` for any of them, the next steps are:  
 In your `tidal.el` file, the `tidal-start-haskell` func should look something like this:
 
     ...
