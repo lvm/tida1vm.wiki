@@ -21,6 +21,7 @@ In your `tidal.el` file, the `tidal-start-haskell` func should look something li
 
 What about multiple MIDI devices? Simply add the import lines for those devices `(tidal-send-string "import Sound.Tidal.{something}")` and repeat the `midiSetters` line with the correct MIDI Port.
 ie:
+  
     ...
     (tidal-send-string "import Sound.Tidal.Volca")
     (tidal-send-string "import Sound.Tidal.VolcaKeys")
@@ -33,7 +34,7 @@ ie:
     ...
     (tidal-send-string "let hush = mapM_ ($ silence) [kys, bss, bts]")
     ...
-
+  
 restart `emacs` and start playing:
 
     cps 1
